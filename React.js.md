@@ -13,6 +13,7 @@ npx create-react-app [folder name]
 
 ```
 > yarn or npm start
-> code .
+> code . or [folderName]
 
 ```
+
